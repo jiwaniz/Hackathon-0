@@ -1,0 +1,8 @@
+# File System Watcher - No external dependencies needed
+# Uses only Python standard library (pathlib, logging, datetime, etc.)
+#
+# When you expand to other watchers, you may need:
+# google-auth-oauthlib  # For Gmail API
+# google-auth-httplib2
+# google-api-python-client
+# playwright              # For WhatsApp web automation

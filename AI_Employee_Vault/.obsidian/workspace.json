@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "b2f5d8df4aa3a84a",
+    "type": "split",
+    "children": [
+      {
+        "id": "26d82fbdcb8d1ef8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5268ef6ddc5bb564",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Needs_Action/FILE_invoice_sample.txt_20260219_150151.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FILE_invoice_sample.txt_20260219_150151"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4d7c7a8e4dd40502",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb647115999ac3d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e83687a8fff60ca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dced5f59a3af6f1e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3419836ec3cf488e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2c51ca0dc0ca3835",
+    "type": "split",
+    "children": [
+      {
+        "id": "a3bb23c82dda3397",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b107c37c2258b0c0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Needs_Action/FILE_invoice_sample.txt_20260219_150151.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for FILE_invoice_sample.txt_20260219_150151"
+            }
+          },
+          {
+            "id": "941b5de51bc8e968",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Needs_Action/FILE_invoice_sample.txt_20260219_150151.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from FILE_invoice_sample.txt_20260219_150151"
+            }
+          },
+          {
+            "id": "65a987582aa0939d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e7d8c7a29cd03993",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "186c105e041803da",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Needs_Action/FILE_invoice_sample.txt_20260219_150151.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of FILE_invoice_sample.txt_20260219_150151"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "5268ef6ddc5bb564",
+  "lastOpenFiles": [
+    "Inbox/meeting_notes.md",
+    "Needs_Action/FILE_invoice_sample.txt_20260219_150151.md",
+    "Needs_Action/FILE_test_file_001.txt_20260219_150151.md",
+    "Needs_Action/FILE_meeting_notes.md_20260219_150151.md",
+    "Inbox/test_file_001.txt",
+    "Inbox/invoice_sample.txt",
+    "Logs/FileSystemWatcher.log",
+    "__pycache__/base_watcher.cpython-312.pyc",
+    "__pycache__",
+    "requirements.txt",
+    "requirements.txt.tmp.819.1771494980870",
+    "README.md",
+    "README.md.tmp.819.1771494952622",
+    "filesystem_watcher.py",
+    "filesystem_watcher.py.tmp.819.1771494930261",
+    "Business_Goals.md",
+    "Company_Handbook.md",
+    "Dashboard.md"
+  ]
+}
